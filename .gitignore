@@ -1,0 +1,12 @@
+kitdir/
+kit2.tar.gz
+requirements.json
+existing_titles.txt
+titles_raw.jsonl
+page.json
+fetch_titles.sh
+prompt.txt
+transcripts.tar.gz
+claim.txt
+HANDOFF.md
+output/
